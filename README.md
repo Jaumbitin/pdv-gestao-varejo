@@ -2,6 +2,12 @@
 
 Sistema de frente de caixa e gestão que desenvolvi para uma loja de varejo e que está em uso no dia a dia da loja. Por isso o código-fonte fica num repositório privado. Este repositório apresenta o projeto: o que o sistema faz, como foi construído e as decisões que tomei, sem expor código, dados ou a identidade do cliente.
 
+![Apresentação do sistema com a tela de frente de caixa](docs/1794865788706.jpg)
+
+![Frente de caixa com leitor de código de barras e carrinho da venda](docs/1794865788805.jpg)
+
+As telas acima usam dados fictícios.
+
 ## O que o sistema faz
 
 - **Frente de caixa:** registro de vendas com forma de pagamento, cancelamento de venda e comprovante.
